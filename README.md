@@ -375,6 +375,7 @@ The Views, Stored Procedures, Stored Functions, and performance-related queries 
 
 ## 13. Project Structure
 
+```text
 Food-Delivery-Database-System/
 |    
 |----- Database/
@@ -407,6 +408,7 @@ Food-Delivery-Database-System/
 |
 |
 |----- README.md
+```
 
 File Description:
 
@@ -455,5 +457,3 @@ It covers the complete database development process, including requirements anal
 The project is structured to demonstrate practical SQL and relational database concepts through a realistic business scenario.
 
 ---
-
-
