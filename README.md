@@ -412,6 +412,7 @@ Food-Delivery-Database-System/
 
 File Description:
 
+```text
 database_design.sql - Database requirements, entities, relationships, cardinality, normalization, and design decisions.
 01_database_creation.sql - Creates the database.
 02_table_creation.sql - Creates all 10 tables.
@@ -426,6 +427,7 @@ EER_diagram.pdf - Visual representation of the database structure and relationsh
 EER_diagram.png - Visual representation of the database structure and relationships.
 
 README.md - Project documentation.
+```
 
 ---
 
@@ -457,3 +459,6 @@ It covers the complete database development process, including requirements anal
 The project is structured to demonstrate practical SQL and relational database concepts through a realistic business scenario.
 
 ---
+
+
+
